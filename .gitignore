@@ -1,0 +1,21 @@
+# Build outputs
+build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# Secrets & local configuration
+.env
+secrets.h
+arduino_secrets.h
+
+# IDE / Editor
+.vscode/
+.idea/
+*.sublime-*
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
